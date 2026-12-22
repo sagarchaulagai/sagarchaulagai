@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0e0d20">
+<title>Rooftops of Bhaktapur · Sagar Chaulagain</title>
+<meta name="description" content="Listen to a year of Sagar Chaulagain’s public GitHub contributions, two beats at a time.">
+<link rel="icon" href="art/aradia.svg">
+<link rel="stylesheet" href="player.css">
+<script type="module" src="player.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <a href="https://github.com/sagarchaulagai">
+      <svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+      Sagar Chaulagain
+    </a>
+    <a href="https://github.com/sagarchaulagai/sagarchaulagai/tree/main/src" aria-label="View source on GitHub">
+      <svg viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5m-3-14L10 21"/></svg>
+      Source
+    </a>
+  </header>
+  <section class="deck" aria-label="Music player">
+    <div class="sleeve">
+      <div class="title">
+        <div class="caption"><span class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span> SIDE B <b>•</b> 84 BPM</div>
+        <h1><img src="art/title.svg" alt="Rooftops of Bhaktapur"></h1>
+      </div>
+    </div>
+    <div class="controls">
+      <audio id="track" preload="metadata" src="rooftops.mp3"></audio>
+      <button id="play" aria-label="Play" title="Play">
+        <svg viewBox="0 0 24 24"><path d="M6 3v18l15-9Z" fill="currentColor" stroke="none"/></svg>
+      </button>
+      <button id="restart" aria-label="Back to the start" title="Back to the start">
+        <svg viewBox="0 0 24 24"><path d="M5 5v14m14-1L9 12l10-6Z" fill="currentColor"/></svg>
+      </button>
+      <div class="time">
+        <span id="elapsed">0:00</span>
+        <input id="seek" type="range" min="0" max="77.286" step=".01" value="0" aria-label="Seek through the track">
+        <span id="duration">1:17</span>
+      </div>
+      <a href="rooftops.mp3" aria-label="Download the MP3" title="Download the MP3" download="Rooftops of Bhaktapur.mp3">
+        <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+      </a>
+    </div>
+    <div id="message" role="status"></div>
+    <noscript><audio controls src="rooftops.mp3"></audio></noscript>
+  </section>
+  <section class="map" aria-label="Contribution calendar">
+    <div class="readout">
+      <h2>52 weeks on GitHub</h2>
+      <div id="week"></div>
+    </div>
+    <div class="grid">
+      <div id="calendar" aria-hidden="true"></div>
+      <input type="range" min="0" max="51" step="1" value="0" id="choose" aria-label="Choose a week">
+    </div>
+    <div class="legend"><span>Dec 2025</span><span>Dec 2026</span></div>
+    <p>Pick a week to jump to it. Each column lasts two beats. Every day I contributed plays a bell, and the busier the day, the higher the note.</p>
+  </section>
+</main>
+</body>
+</html>
